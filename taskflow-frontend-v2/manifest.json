@@ -1,0 +1,11 @@
+
+{
+    "name":"TaskFlow",
+    "short_name":"TaskFlow",
+    "start_url":"./index.html",
+    "display":"standalone",
+    "background_color":"#ffffff",
+    "theme_color":"#111827",
+    "description":"PWA de gerenciamento de tarefas",
+    "icons":[]
+}
